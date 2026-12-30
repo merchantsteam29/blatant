@@ -1,0 +1,1 @@
+This game is a Windows download. The Game Library reads this file and shows a download button instead of Play.
