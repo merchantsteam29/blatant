@@ -1,5 +1,23 @@
 [
   {
+    "version": "2.3",
+    "date": "2027-01-01",
+    "title": "TRUST NO BOT",
+    "tagline": "Secret stamps, fairer clues, and bots you can't just copy.",
+    "banner": "web/banner-2.3.jpg",
+    "notes": [
+      "Stamps are secret now. You see who has voted, but not for whom. When everybody is done, all the stamps land on the board together.",
+      "Copying the bots doesn't work any more. They are right about half of the time, and when they are wrong, several of them are wrong about the same person.",
+      "Bots can't ban anybody on their own. As long as a clean real player is in the match, one of the stamps has to come from a real player.",
+      "Bots tell you what they saw and where, but not who it was. Asking about everybody by name gives nothing away. You can still convince them, best with real proof.",
+      "One mark each round instead of three, so the board can't be filled with fake evidence. If you pin something on an innocent player who gets banned, you get no mark next round.",
+      "The best shooter isn't the best detective any more. Everybody gets a scan or a camera each round, and the two players with the fewest kills get both.",
+      "Kills as a clean player pay $25 each, even if you lose.",
+      "Notes from bots can hang on the wrong person. Watch the replay before you believe one.",
+      "Everybody in a room needs version 2.3."
+    ]
+  },
+  {
     "version": "2.2",
     "date": "2027-01-01",
     "title": "CASE CLOSED",
