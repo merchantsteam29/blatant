@@ -1,5 +1,23 @@
 [
   {
+    "version": "2.4",
+    "date": "2027-01-02",
+    "title": "NEW GROUND",
+    "tagline": "Every map rebuilt, and distance matters now.",
+    "banner": "web/banner-2.4.jpg",
+    "notes": [
+      "All four maps are built again from scratch: same places, a bit smaller, more cover, furnished rooms, and no more flickering walls.",
+      "Compound 17 has a footbridge between the warehouse and the command building, fire stairs, and a water tower in the middle.",
+      "Pier 9 has a door in the side of the ship that leads straight into the cargo hold, and a path over the containers from the fish market to the harbour office.",
+      "Station 13 has a second way off each balcony, and kiosks and machines to hide behind in the big rooms.",
+      "Happyland has a teacup ride, picnic tables, and a path over the staff hut into the top floor of the fun house.",
+      "Guns do less damage the farther away you are. Every gun has its own range, shown when you pick it. Far away, the hit marker is smaller and quieter.",
+      "The sniper never loses damage. One shot to the head or chest kills at any distance. Arms and legs take two.",
+      "You step over kerbs and other low things instead of getting stuck on them.",
+      "Everybody in a room needs version 2.4."
+    ]
+  },
+  {
     "version": "2.3",
     "date": "2027-01-01",
     "title": "TRUST NO BOT",
